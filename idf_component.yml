@@ -1,4 +1,4 @@
-version: "0.0.3"
-description: "A simple example component"
-url: "https://github.com/SolderedElectronics/soldered-esp-idf-component-template"
+version: "0.0.1"
+description: "Driver for the Microchip MCP4018 I2C digital rheostat (5k/10k/50k/100k variants)"
+url: "https://github.com/SolderedElectronics/Soldered-MCP4018-ESP-IDF-Component"
 license: "GPL-3.0"
